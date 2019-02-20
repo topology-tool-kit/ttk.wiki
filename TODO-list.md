@@ -7,6 +7,7 @@
 - MDS embedding from distance matrix
 - MT edit distances
 - FTC, FTR
+- TTK_ENABLE_OPENMP_1, TTK_ENABLE_OPENMP_2 (to enable at least openmp 1 calls on Windows)
 - Branch decomposition
 
 # Misc
