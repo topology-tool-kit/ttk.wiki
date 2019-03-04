@@ -1,6 +1,7 @@
 # Features
-- MR grids
 - Surface quadrangulation
+- MR grids
+- fix double-templating
 - High dimensional simplicial complexes (generic support d > 3)
 - Rips complex 
 - Combinatorial vector field data topology
