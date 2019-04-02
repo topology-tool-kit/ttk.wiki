@@ -1,9 +1,10 @@
 # Features
 - Surface quadrangulation
-- MR grids
-- fix double-templating (check for VTKIDTYPE)
-- High dimensional simplicial complexes (generic support d > 3)
 - Rips complex 
+- MR grids
+- High dimensional simplicial complexes (generic support d > 3)
+- Improve multiple input handling
+- fix double-templating (check for VTKIDTYPE)
 - Combinatorial vector field data topology
 - MDS embedding from distance matrix
 - MT edit distances
