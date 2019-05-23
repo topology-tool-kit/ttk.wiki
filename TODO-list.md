@@ -2,6 +2,7 @@
 - Surface quadrangulation
 - Rips complex 
 - MR grids
+- experiment processLowerStar
 - High dimensional simplicial complexes (generic support d > 3)
 - Improve multiple input handling
 - fix double-templating (check for VTKIDTYPE)
