@@ -3,6 +3,7 @@
 - Rips complex 
 - MR grids
 - experiment processLowerStar
+- experiment with ananonda?
 - High dimensional simplicial complexes (generic support d > 3)
 - Improve multiple input handling
 - fix double-templating (check for VTKIDTYPE)
