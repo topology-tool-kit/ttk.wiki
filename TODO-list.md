@@ -1,7 +1,7 @@
 # Features
 - Surface quadrangulation
 - fix restriction on vtu for topological simplification?
-- various state files (harmonic ftr, multi-scale mapper, mfeat)
+- various state files (harmonic ftr, multi-scale mapper, mfeat, topological compression?)
 - Rips complex 
 - MR grids
 - experiment processLowerStar
