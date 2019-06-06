@@ -1,5 +1,6 @@
 # Features
 - Surface quadrangulation
+- various state files (harmonic ftr, mapper, mfeat)
 - Rips complex 
 - MR grids
 - experiment processLowerStar
