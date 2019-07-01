@@ -19,7 +19,7 @@ For this, we recommend to use scripts such as [this one](https://github.com/bari
 
 
 # 3. Submitting a new module
-  - **Before submitting a new module**, we invite you to read our [Guidelines for Developing a New TTK Module](https://github.com/topology-tool-kit/ttk/wiki/Guidelines-for-Developing-a-New-TTK-Module).
+  - **Before submitting a new module**, we invite you to read our [Guidelines for Developing a New TTK Module](https://github.com/topology-tool-kit/ttk/wiki/Guidelines-for-Developing-a-New-TTK-Module). Also, before submitting your pull-request to [TTK's source repository](https://github.com/topology-tool-kit/ttk), please make sure that your fork is in sync with the latest version of TTK's source tree (typically by entering a command like <code>git pull ttk-public master</code>, where <code>ttk-public</code> is the name of your remote pointing to TTK's public source tree).
   - Please submit a pull-request with an example to [ttk-data](https://github.com/topology-tool-kit/ttk-data):
     - Provide a ParaView state file (*.pvsm) in the <code>states/</code> directory which runs your new module. This example will be used to both test and demo your module.
     - Provide new data sets if needed. For new data sets, please update the [README](https://github.com/topology-tool-kit/ttk-data/blob/master/README) file to include the corresponding references.
