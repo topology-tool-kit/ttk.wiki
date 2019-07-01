@@ -35,12 +35,14 @@ Now, before diving in the implementation of your module, we invite you to read c
 # 2. Implementation recommendations
   - Base layer: 
     - The base TTK classes (implementing the core of your module) should be implemented as **templatized functors** (as initially declared with the above scripts). This means that your base class should **not** store data. It should only be passed a pointer to an input buffer to read, and a pointer to an output buffer to fill. It is recommend to templatize the core functions of your class to be generic to the type of data considered on the input and the output (float, double, char, etc., as initially declared with the above scripts).
-    - By default (as initially declared with the above scripts), each TTK base class inherits from the <code>ttk::Debug</code> class, which holds some information about:
+    - By default (as initially declared with the above scripts), each TTK base class inherits from the [<code>ttk::Debug</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1Debug.html), which holds some information about:
       - the current debug level (<code>debugLevel_</code>, setup by the calling program with the function <code>setDebugLevel()</code>)
       - the current thread number (<code>threadNumber_</code>, setup by the calling program with the function <code>setThreadNumber()</code>, default value: number of cores on the system).
       - a pointer to the calling wrapper (used by the VTK layer)
     - To print some messages on the standard outputs, **please do not use std::cout or std::cerr**. Please use the <code>dMsg()</code> function of your TTK class instead (see the [doxygen documentation of the <code>ttk::Debug</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1Debug.html))
-    - To measure time, please use the <code>ttk::Timer</code> classs
+    - TTK provides a number of general-purpose classes that may make your life easier in the development of the base classes of your module:
+      - To measure time in your code, please use the [<code>ttk::Timer</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1Timer.html).
+      - To perform some geometrical computation, please checkout the doxygen documentation of the [<code>ttk::Geometry</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1Geometry.html). It is very likely that what you need is already implemented there (dot products, cross products, barycentric coordinates, etc). If it is not, this class is the right place to implement new, low-level, geometry related functions.
     - We recommend to use OpenMP as soon as possible. Please wrap any OpenMP call around <code>#ifdef </code>
     - Geometry class
     - 
