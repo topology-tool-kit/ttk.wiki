@@ -10,7 +10,7 @@ Please find below a few guidelines that will help you integrate some new code in
 * ttk source tree already configured. signup to both sites, connect your github account to get on-commit build check on your fork
 
 # 3. Submitting a new module
-* see the guidelines for designing a new module (wiki-page)
+* Please, see the guidelines for designing a new module: https://github.com/topology-tool-kit/ttk/wiki/Submitting-a-new-module-to-TTK
 * submit a pull-request with an example to https://github.com/topology-tool-kit/ttk-data:
   - provide a ParaView state file (*.pvsm) in the 'states' directory which runs your new module
   - provide new data sets if needed.
