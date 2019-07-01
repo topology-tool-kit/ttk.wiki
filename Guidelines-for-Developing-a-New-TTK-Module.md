@@ -4,10 +4,18 @@ Please take the time to review our guidelines below, which will hopefully ease y
 
 # 1. Module structure
 As documented in [TTK's companion paper](https://topology-tool-kit.github.io/stuff/ttk.pdf), each TTK module is organized in 3 layers:
-  - Base layer <code>core/base/</code>:
-  - VTK layer <code>core/vtk</code>:
-  - ParaView layer <code>paraview</code>:
+  - Base layer <code>core/base/</code>: This directory contains the implementations of the core algorithms.
+  - VTK layer <code>core/vtk</code>: This directory provides wrappers for the VTK API.
+  - ParaView layer <code>paraview/</code>: This directory provides XML specifications for the ParaView support.
+We provide a set of scripts which will help you create automatically all the necessary files.
+To create a blank new module, enter the following command from the top of TTK's source tree: <code>scripts/createTTKmodule.sh <Name, first letter in uppercase, no space. for example: HelloWorld></code>
 
+Assuming your module name is <code>HelloWorld</code>The above command will create the following directories:
+  - <code>core/base/helloWorld</code>
+  - <code>core/vtk/ttkHelloWorld</code>
+  - <code>core/paraview/HelloWorld</code>
+  - <code>standalone/HelloWorld</code>
+The latter item (<code>standalone/HelloWorld</code>) contains 2 standalone programs using your new module (one in command line, the other one with a basic VTK-based GUI).
 
 # 2. Implementation recommendations
   - base layer: 
