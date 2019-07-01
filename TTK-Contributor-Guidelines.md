@@ -22,5 +22,4 @@ Please find below a few guidelines that will help you integrate some new code in
 * prepare, if possible, a video tutorial, similar to these: https://topology-tool-kit.github.io/tutorials.html. in this video, you should:
   - open a terminal and load your state file demo to explain what it does and what it shows
   - re-open paraview and rebuild your state file pipeline from scratch (to show people how to put things together)
-
-* make a PR to https://github.com/topology-tool-kit/ttk-data with an example data set and an example paraview state file (we will use that for testing and demoing the feature). 
+From our experience, video tutorials are essential to get people to use a new feature.
