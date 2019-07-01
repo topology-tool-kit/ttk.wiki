@@ -24,14 +24,17 @@ If you wish to delete a module (for instance the above <code>HelloWorld</code> e
 You can also create a new module by cloning an already-existing module (which is particularly useful to copy a specific configuration of the VTK layer, in terms of inputs and outputs):
 <code>scripts/cloneTTKmodule.sh <SourceTTKmodule> <DestinationTTKmodule></code>
 
-If you created your module with the <code>createTTKmodule.sh</code> script, you can start to adjust the module to your needs by typically updating the input and output specification at the VTK/ParaView layers. For this, follow the <code>TODO</code> comments in order from the file <code>core/vtk/ttkHelloWorld/ttkHelloWorld.h</code>. Note that modifications made to the VTK layer will have to be reported to the ParaView and standalone components.
+If you created your module with the <code>createTTKmodule.sh</code> script, you can start to adjust the module to your needs by typically updating the input and output specification at the VTK/ParaView layers. For this, follow the <code>TODO</code> comments, in increasing order, from the file <code>core/vtk/ttkHelloWorld/ttkHelloWorld.h</code>. Note that modifications made to the VTK layer will have to be reported to the ParaView and standalone components.
 
-Once you have adjusted the inputs and outputs of your TTK module, you can proceed with the implementation of the core algorithm in the base layer. For this, follow the <code>TODO</code> comments in order from the file <code>core/base/helloWorld/HelloWorld.h</code>. Note that this file contains many other comments providing useful recommendations.
+Once you have adjusted the inputs and outputs of your TTK module, you can proceed with the implementation of the core algorithm in the base layer. For this, follow the <code>TODO</code> comments, in increasing order, from the file <code>core/base/helloWorld/HelloWorld.h</code>. Note that this file contains many other comments providing useful recommendations (in particular regarding interactions with TTK's internal triangulation data structure).
 
-Note that by default, new modules will use TTK's triangulation data structure for efficient mesh traversals. Please review this [class documentation](https://topology-tool-kit.github.io/doc/html/classttk_1_1Triangulation.html) before using it, as it uses a pre-conditioning mechanism.
+Note that by default, new modules will use TTK's internal triangulation data structure for efficient mesh traversals. Please review this [class documentation](https://topology-tool-kit.github.io/doc/html/classttk_1_1Triangulation.html) before using it, as it uses a pre-conditioning mechanism.
+
+Now, before diving in the implementation of your module, we invite you to read carefully the following recommendations.
 
 # 2. Implementation recommendations
   - base layer: 
+    - The core TTK classes (implementing the core of your module) should be implemented as templatized functors.
     - dMsg
   - vtk layer:
     - helloworld
