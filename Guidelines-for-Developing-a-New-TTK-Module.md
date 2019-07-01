@@ -57,7 +57,7 @@ Now, before diving in the implementation of your module, we invite you to read c
       - Add the necessary compile instructions in <code>core/functions.cmake</code>
       - Add the necessary compile instructions in <code>core/base/functions.cmake</code>
       - Add the necessary dependency handling instructions in <code>core/base/TTKBaseConfig.cmake.in</code>
-      - In your base class, protect the usage of the calls to the third-party library and return an error message if it has not been installed. See the files <code>core/base/topologicalCompression/TopologicalCompression.h</code> and <code>core/base/topologicalCompression/TopologicalCompression.cpp</code> for an example (applied to ZLIB).
+      - In your base class, protect the usage of the calls to the third-party library and return an error message if it has not been installed. See the files [<code>core/base/topologicalCompression/TopologicalCompression.h</code>](https://github.com/topology-tool-kit/ttk/blob/master/core/base/topologicalCompression/TopologicalCompression.h) and [<code>core/base/topologicalCompression/TopologicalCompression.cpp</code>](https://github.com/topology-tool-kit/ttk/blob/master/core/base/topologicalCompression/TopologicalCompression.cpp) for an example (applied to ZLIB).
   - **TODO** VTK layer:
     - pointer to VTK documentation 
     - by default shallowcopy, deepcopy only for data which needs to be modified (smoother version of an input field)
@@ -69,7 +69,7 @@ Now, before diving in the implementation of your module, we invite you to read c
     - Never use <code>new</code> (or related functions, such as VTK's <code>::New()</code>).
 # 3. Documentation
 # 3. Authorship and references
-  - To track down original authorship directly from the source, please add your name and email address (with the <code>\author</code> Doxygen command) at the beginning of your header files (see for instance <code>core/base/blank/Blank.h</code>)
+  - To track down original authorship directly from the source, please add your name and email address (with the <code>\author</code> Doxygen command) at the beginning of your header files (see for instance [<code>core/base/blank/Blank.h</code>](https://github.com/topology-tool-kit/ttk/blob/master/core/base/blank/Blank.h))
   - If your work implements a specific research paper, please mention that:
     - in your header files, with a Doxygen paragraph called "Related publication". See [<code>core/base/topologicalSimplification/TopologicalSimplification.h</code>](https://github.com/topology-tool-kit/ttk/blob/master/core/base/topologicalSimplification/TopologicalSimplification.h) for an example.
     - in the online help of the ParaView layer of your module. See [<code>paraview/TopologicalSimplification/TopologicalSimplification.xml</code>](https://github.com/topology-tool-kit/ttk/blob/master/paraview/TopologicalSimplification/TopologicalSimplification.xml) for an example.
