@@ -17,8 +17,6 @@ For this, we recommend to use scripts such as [this one](https://github.com/bari
   - TTK uses some basic continuous integration, which consists in testing for build success under Linux (with [travis](https://travis-ci.org/)) and Windows (with [app-veyor](https://www.appveyor.com/)) upon each commit or pull request. **Your pull request will not be merged if it fails these tests**.
   - To make your life easier, we recommend that you sign up for both services (which both offer free plans) and that you connect your TTK github fork to these services. This will run the build tests upon each of your commits to your local TTK repository.
 
-* use travis-ci (linux), app-veyor (windows), your PR will not be merged if it fails this step.
-* ttk source tree already configured. signup to both sites, connect your github account to get on-commit build check on your fork
 
 # 3. Submitting a new module
 * Please, see the guidelines for designing a new module: https://github.com/topology-tool-kit/ttk/wiki/Submitting-a-new-module-to-TTK
