@@ -70,7 +70,7 @@ Now, before diving in the implementation of your module, we invite you to read c
     - SetVoidPointer
   - **TODO** ParaView layer: make sure to assign your module to the right category.
 
-  - ** TODO** General recommendations:
+  - **TODO** General recommendations:
     - Never use <code>new</code> (or related functions, such as VTK's <code>::New()</code>).
 # 3. Documentation
   - TTK uses [Doxygen](http://www.doxygen.nl/) to generate online documentations.
