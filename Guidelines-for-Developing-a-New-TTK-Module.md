@@ -51,7 +51,13 @@ Now, before diving in the implementation of your module, we invite you to read c
   - Third-party dependencies:
     - Third-party dependencies **should be handled at the base layer**. 
     - If a third-party dependency is not found, **your module should still build and run**. At run time, an error message can be reported about the missing dependency.
-    - 
+    - To add a third-party dependency in your code, follow the example of the inclusion of ZLIB:
+      - Add the necessary <code>find_package</code> instructions in <code>core/CMakeLists.txt</code>
+      - Add the necessary compile instructions in <code>core/functions.cmake</code>
+      - Add the necessary compile instructions in <code>core/base/functions.cmake</code>
+      - Add the necessary dependency handling instructions in <code>core/base/TTKBaseConfig.cmake.in</code>
+      - Add the status message regarding the presence of your third-party library in <code>functions.cmake</code>
+      - In your base class, protect the usage of the calls to the third-party library and return an error message if it has not been installed. For the example of ZLIB, see the files <code>core/base/topologicalCompression/TopologicalCompression.h</code> and <code>core/base/topologicalCompression/TopologicalCompression.cpp</code>
   - VTK layer:
     - pointer to VTK documentation 
     - by default shallowcopy, deepcopy only for data which needs to be modified (smoother version of an input field)
