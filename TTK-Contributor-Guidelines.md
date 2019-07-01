@@ -3,8 +3,8 @@ Thanks for contributing to TTK!
 Please find below a few guidelines that we invite you to consider before making a pull request.
 
 # 1. Code formatting
-  - To make TTK's source code more homogeneous and readable, we use clang-format (https://clang.llvm.org/docs/ClangFormat.html). A style file is already available in TTK's source tree.
-Before creating a new pull request, please make sure that you clang-formatted your local 
+  - To make TTK's source code more homogeneous and readable, we use [clang-format](https://clang.llvm.org/docs/ClangFormat.html). A style file is already available in TTK's source tree.
+__Before creating a new pull request__, please make sure that you clang-formatted your local 
 repository by entering the following command at the top of TTK's source tree: <code>
 $ clang-format -i -style=file core/\*/\*/\*h core/\*/\*/\*cpp core/\*/\*/\*inl standalone/\*/\*/\*cpp
 </code>
@@ -14,6 +14,8 @@ For this, we recommend to use scripts such as this one: https://github.com/baris
 
 
 # 2. Continuous integration
+  - TTK uses some basic continuous integration, which consists in testing for build success under Linux (with https://travis-ci.org/) and Windows (with https://www.appveyor.com/) upon each commit or pull request. **Your pull request will not be merged if it fails these tests**.
+
 * use travis-ci (linux), app-veyor (windows), your PR will not be merged if it fails this step.
 * ttk source tree already configured. signup to both sites, connect your github account to get on-commit build check on your fork
 
