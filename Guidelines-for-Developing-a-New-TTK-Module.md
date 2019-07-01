@@ -48,6 +48,10 @@ Now, before diving in the implementation of your module, we invite you to read c
       - If you use an already-existing base layer class in the base class of your own module, please update your base class <code>CMakeLists.txt</code> file accordingly to make sure that your class links against that already-existing class (see for instance [<code>core/base/scalarFieldCriticalPoints/CMakeLists.txt</code>](https://github.com/topology-tool-kit/ttk/blob/master/core/base/scalarFieldCriticalPoints/CMakeLists.txt), where the class <code>ttk::ScalarFieldCriticalPoints</code> links against the <code>ttk::UnionFind</code> class in addition to the default <code>ttk::Triangulation</code> one).
     - We recommend to use OpenMP as soon as possible. Please wrap any OpenMP call around <code>#ifdef TTK_ENABLE_OPENMP</code> and <code>#endif</code> statements.
     - At the beginning of each function, wrap the check of the validity of its parameters around <code>#ifdef TTK_ENABLE_KAMIKAZE</code> and <code>#endif</code> statements (see [<code>core/base/blank/Blank.h</code>](https://github.com/topology-tool-kit/ttk/blob/master/core/base/blank/Blank.h) for an example). When built in KAMIKAZE mode, TTK will skip these sanity checks for faster performances.
+    - Function prototypes in the base layer are based on the following conventions:
+      - Functions return an error code (0 if success).
+      - Inputs are passed as function arguments with const references (const pointers if not possible otherwise).
+      - Outputs are passed as function arguments with references (pointers if not possible otherwise).
   - Third-party dependencies:
     - Third-party dependencies **should be handled at the base layer**. 
     - If a third-party dependency is not found, **your module should still build and run**. At run time, an error message can be reported about the missing dependency.
