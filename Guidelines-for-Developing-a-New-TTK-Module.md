@@ -47,11 +47,16 @@ Now, before diving in the implementation of your module, we invite you to read c
       - Several other classes from the base layer can be useful for the development of your own module (see for instance: [<code>ttk::Dijkstra</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1Dijkstra.html), [<code>ttk::DimensionReduction</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1DimensionReduction.html), [<code>ttk::Laplacian</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1Laplacian.html), [<code>ttk::UnionFind</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1UnionFind.html)). Please have a quick look at the list of available classes before implementing a new algorithm your module may need. Note that if your module need a specific functionality, it may be useful to implement it as a separate base layer class (for instance the <code>ttk::HarmonicField</code> class uses the <code>ttk::Laplacian</code> class, which uses itself the <code>ttk::Geometry</code> class). 
       - If you use an already-existing base layer class in the base class of your own module, please update your base class <code>CMakeLists.txt</code> file accordingly to make sure that your class links against that already-existing class (see for instance <code>core/base/scalarFieldCriticalPoints/CMakeLists.txt</code>, where the class <code>ttk::ScalarFieldCriticalPoints</code> links against the <code>ttk::UnionFind</code> class in addition to the default <code>ttk::Triangulation</code> one).
     - We recommend to use OpenMP as soon as possible. Please wrap any OpenMP call around <code>#ifdef TTK_ENABLE_OPENMP</code> and <code>#endif</code> statements.
-    - At the beginning of each function, wrap the check of the validity of its parameters around <code>#ifdef TTK_ENABLE_KAMIKAZE</code> and <code>#endif</code> statements (see <code>core/base/blank/Blank.h</code> for an example).
+    - At the beginning of each function, wrap the check of the validity of its parameters around <code>#ifdef TTK_ENABLE_KAMIKAZE</code> and <code>#endif</code> statements (see <code>core/base/blank/Blank.h</code> for an example). When built in KAMIKAZE mode, TTK will skip these sanity checks for faster performances.
   - Third-party dependencies:
     - Third-party dependencies **should be handled at the base layer**. 
+    - If a third-party dependency is not found, **your module should still build and run**. At run time, an error message can be reported about the missing dependency.
+    - 
   - VTK layer:
-    - helloworld
+    - pointer to VTK documentation 
+    - by default shallowcopy, deepcopy only for data which needs to be modified (smoother version of an input field)
+    - GetVoidPointer
+    - SetVoidPointer
   - ParaView layer: make sure to assign your module to the right category.
 
   - General recommendations:
