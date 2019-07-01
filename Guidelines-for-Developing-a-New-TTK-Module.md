@@ -34,7 +34,7 @@ Now, before diving in the implementation of your module, we invite you to read c
 
 # 2. Implementation recommendations
   - base layer: 
-    - The core TTK classes (implementing the core of your module) should be implemented as templatized functors.
+    - The base TTK classes (implementing the core of your module) should be implemented as **templatized functors** (as initially declared with the above scripts). This means that your base class should **not** store data. It should only be passed a pointer to an input buffer to read, and a pointer to an output buffer to fill. It is recommend to templatize the core functions of your class to be generic to the type of data considered on the input and the output (float, double, char, etc., as initially declared with the above scripts).
     - dMsg
   - vtk layer:
     - helloworld
