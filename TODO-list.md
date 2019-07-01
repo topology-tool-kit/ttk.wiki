@@ -16,6 +16,3 @@
 - TTK_ENABLE_OPENMP_1, TTK_ENABLE_OPENMP_LATEST (to enable at least openmp 1 calls on Windows)
 - Branch decomposition
 
-# Misc
-- Contributor's guide wikipage
-- Automatic code indentation
