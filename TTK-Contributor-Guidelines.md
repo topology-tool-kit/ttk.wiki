@@ -6,8 +6,10 @@ To make TTK's source more homogeneous and readable, we use clang-format (https:/
 Before creating a new pull request, please make sure that you clang-formatted your local repository:
 
 <code>
-clang-format -i -style=file core/*/*/*h core/*/*/*cpp core/*/*/*inl standalone/*/*/*cpp
+$ clang-format -i -style=file core/*/*/*h core/*/*/*cpp core/*/*/*inl standalone/*/*/*cpp
 </code>
+
+
 
 To make your life even easier, we recommend that you setup a clang-format pre-commit hook, which will automatically run clang-format on any of your commits to your local repository.
 For this, we recommend to use scripts such as this one: https://github.com/barisione/clang-format-hooks/
