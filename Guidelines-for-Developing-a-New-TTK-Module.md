@@ -21,6 +21,11 @@ At this point, if you build and install TTK, your new module should be readily a
 
 If you wish to delete a module (for instance the above <code>HelloWorld</code> example), enter the following command: <code>$ scripts/deleteTTKmodule.sh HelloWorld</code>
 
+You can also create a new module by cloning an already-existing module (which is particularly useful to copy a specific configuration of the VTK layer, in terms of inputs and outputs):
+<code>scripts/cloneTTKmodule.sh <SourceTTKmodule> <DestinationTTKmodule></code>
+
+If you created your module with the <code>createTTKmodule.sh</code> script, you can start to adjust the module to your needs by typically updating the input and output specification at the VTK/ParaView layers. For this, follow the <code>TODO</code> comments in order from the file <code>core/vtk/ttkHelloWorld/ttkHelloWorld.h</code>. Note that modifications made to the VTK layer will have to be reported to the ParaView and standalone components.
+
 # 2. Implementation recommendations
   - base layer: 
     - dMsg
