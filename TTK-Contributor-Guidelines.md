@@ -24,6 +24,3 @@ Please find below a few guidelines that will help you integrate some new code in
 - re-open paraview and rebuild your state file pipeline from scratch (to show people how to put things together)
 
 * make a PR to https://github.com/topology-tool-kit/ttk-data with an example data set and an example paraview state file (we will use that for testing and demoing the feature). 
-
-# 4. General guidelines for designing a new module
-* scripts/
