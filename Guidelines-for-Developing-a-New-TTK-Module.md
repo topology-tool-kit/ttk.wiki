@@ -15,7 +15,7 @@ Assuming your module name is <code>HelloWorld</code>The above command will creat
   - <code>core/vtk/ttkHelloWorld</code>
   - <code>core/paraview/HelloWorld</code>
   - <code>standalone/HelloWorld</code>
-The latter item (<code>standalone/HelloWorld</code>) contains 2 standalone programs using your new module (one in command line, the other one with a basic VTK-based GUI).
+The latter item (<code>standalone/HelloWorld</code>) contains 2 standalone programs using your new module (one in command line, the other one with a basic VTK-based GUI). If you do now wish to provide/maintain these standalone programs, simply remove the directory <code>standalone/HelloWorld</code>.
 
 # 2. Implementation recommendations
   - base layer: 
