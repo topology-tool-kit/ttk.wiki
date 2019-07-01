@@ -2,6 +2,7 @@ Thanks for considering contributing to TTK!
 Please find below a few guidelines that will help you integrate some new code in TTK seamlessly.
 
 # 1. Code formatting
+To make TTK's source more homogeneous and readable, we use clang-format.
 * clang-format -i -style=file core/*/*/*h core/*/*/*cpp core/*/*/*inl standalone/*/*/*cpp
 * git pre-commit hook
 
