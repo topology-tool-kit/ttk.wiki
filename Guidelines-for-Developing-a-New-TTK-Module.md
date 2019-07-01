@@ -33,13 +33,22 @@ Note that by default, new modules will use TTK's internal triangulation data str
 Now, before diving in the implementation of your module, we invite you to read carefully the following recommendations.
 
 # 2. Implementation recommendations
-  - base layer: 
+  - Base layer: 
     - The base TTK classes (implementing the core of your module) should be implemented as **templatized functors** (as initially declared with the above scripts). This means that your base class should **not** store data. It should only be passed a pointer to an input buffer to read, and a pointer to an output buffer to fill. It is recommend to templatize the core functions of your class to be generic to the type of data considered on the input and the output (float, double, char, etc., as initially declared with the above scripts).
-    - dMsg
-  - vtk layer:
+    - By default (as initially declared with the above scripts), each TTK base class inherits from the <code>ttk::Debug</code> class, which holds some information about:
+      - the current debug level (<code>debugLevel_</code>, setup by the calling program with the function <code>setDebugLevel()</code>)
+      - the current thread number (<code>threadNumber_</code>, setup by the calling program with the function <code>setThreadNumber()</code>, default value: number of cores on the system).
+      - a pointer to the calling wrapper (used by the VTK layer)
+    - To print some messages on the standard outputs, **please do not use std::cout or std::cerr**. Please use the <code>dMsg()</code> function of your TTK class instead (see the [doxygen documentation of the <code>ttk::Debug</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1Debug.html))
+    - To measure time, please use the <code>ttk::Timer</code> classs
+    - We recommend to use OpenMP as soon as possible. Please wrap any OpenMP call around <code>#ifdef </code>
+    - Geometry class
+    - 
+  - VTK layer:
     - helloworld
   - ParaView layer: make sure to assign your module to the right category.
   - Third-party dependencies:
+    - Third-party dependencies **should be handled at the base layer**. 
   - General recommendations:
     - Never use <code>new</code> (or related functions, such as VTK's <code>::New()</code>).
 # 3. Authorship and references
