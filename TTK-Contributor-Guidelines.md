@@ -19,7 +19,7 @@ For this, we recommend to use scripts such as [this one](https://github.com/bari
 
 
 # 3. Submitting a new module
-* Please, see the guidelines for designing a new module: https://github.com/topology-tool-kit/ttk/wiki/Submitting-a-new-module-to-TTK
+  - **Before submitting or creating a new module**, we invite you to read [Guidelines for Developing a New TTK Module](https://github.com/topology-tool-kit/ttk/wiki/Submitting-a-new-module-to-TTK).
 * submit a pull-request with an example to https://github.com/topology-tool-kit/ttk-data:
   - provide a ParaView state file (*.pvsm) in the 'states' directory which runs your new module
   - provide new data sets if needed.
