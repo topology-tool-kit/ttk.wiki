@@ -73,6 +73,9 @@ Now, before diving in the implementation of your module, we invite you to read c
   - ** TODO** General recommendations:
     - Never use <code>new</code> (or related functions, such as VTK's <code>::New()</code>).
 # 3. Documentation
+  - TTK uses [Doxygen](http://www.doxygen.nl/) to generate online documentations.
+  - Please provide a general documentation for each class you write.
+  - Within each class, please provide a documentation for each function. See the [<code>ttk::Triangulation</code> class](https://github.com/topology-tool-kit/ttk/blob/master/core/base/triangulation/Triangulation.h) for an example.
 # 4. Authorship and references
   - To track down original authorship directly from the source, please add your name and email address (with the <code>\author</code> Doxygen command) at the beginning of your header files (see for instance [<code>core/base/blank/Blank.h</code>](https://github.com/topology-tool-kit/ttk/blob/master/core/base/blank/Blank.h))
   - If your work implements a specific research paper, please mention that:
