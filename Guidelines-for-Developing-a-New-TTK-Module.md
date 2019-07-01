@@ -69,7 +69,7 @@ Now, before diving in the implementation of your module, we invite you to read c
   - ** TODO** General recommendations:
     - Never use <code>new</code> (or related functions, such as VTK's <code>::New()</code>).
 # 3. Documentation
-# 3. Authorship and references
+# 4. Authorship and references
   - To track down original authorship directly from the source, please add your name and email address (with the <code>\author</code> Doxygen command) at the beginning of your header files (see for instance [<code>core/base/blank/Blank.h</code>](https://github.com/topology-tool-kit/ttk/blob/master/core/base/blank/Blank.h))
   - If your work implements a specific research paper, please mention that:
     - in your header files, with a Doxygen paragraph called "Related publication". See [<code>core/base/topologicalSimplification/TopologicalSimplification.h</code>](https://github.com/topology-tool-kit/ttk/blob/master/core/base/topologicalSimplification/TopologicalSimplification.h) for an example.
