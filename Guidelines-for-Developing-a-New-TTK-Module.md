@@ -26,12 +26,17 @@ You can also create a new module by cloning an already-existing module (which is
 
 If you created your module with the <code>createTTKmodule.sh</code> script, you can start to adjust the module to your needs by typically updating the input and output specification at the VTK/ParaView layers. For this, follow the <code>TODO</code> comments in order from the file <code>core/vtk/ttkHelloWorld/ttkHelloWorld.h</code>. Note that modifications made to the VTK layer will have to be reported to the ParaView and standalone components.
 
+Once you have adjusted the inputs and outputs of your TTK module, you can proceed with the implementation of the core algorithm in the base layer. For this, follow the <code>TODO</code> comments in order from the file <code>core/base/helloWorld/HelloWorld.h</code>. Note that this file contains many other comments providing useful recommendations.
+
+Note that by default, new modules will use TTK's triangulation data structure for efficient mesh traversals. Please review this [class documentation](https://topology-tool-kit.github.io/doc/html/classttk_1_1Triangulation.html) before using it, as it uses a pre-conditioning mechanism.
+
 # 2. Implementation recommendations
   - base layer: 
     - dMsg
   - vtk layer:
     - helloworld
   - ParaView layer: make sure to assign your module to the right category.
+  - Third-party dependencies:
   - General recommendations:
     - Never use <code>new</code> (or related functions, such as VTK's <code>::New()</code>).
 # 3. Authorship and references
