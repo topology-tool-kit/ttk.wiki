@@ -42,7 +42,9 @@ Now, before diving in the implementation of your module, we invite you to read c
     - To print some messages on the standard outputs, **please do not use std::cout or std::cerr**. Please use the <code>dMsg()</code> function of your TTK class instead (see the [doxygen documentation of the <code>ttk::Debug</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1Debug.html))
     - TTK provides a number of general-purpose classes that may make your life easier in the development of the base classes of your module:
       - To measure time in your code, please use the [<code>ttk::Timer</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1Timer.html).
-      - To perform some geometrical computation, please checkout the doxygen documentation of the [<code>ttk::Geometry</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1Geometry.html). It is very likely that what you need is already implemented there (dot products, cross products, barycentric coordinates, etc). If it is not, this class is the right place to implement new, low-level, geometry related functions.
+      - To perform some geometrical computation (dot products, cross products, barycentric coordinates, etc), please checkout the doxygen documentation of the [<code>ttk::Geometry</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1Geometry.html). It is very likely that what you need is already implemented there. If it is not, this class is the right place to implement new, low-level, geometry related functions.
+      - The  [<code>ttk::OsCall</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1OsCall.html) provides basic support for interacting with the OS.
+      - The [<code>ttk::CommandLineParser</code> class](https://topology-tool-kit.github.io/doc/html/classttk_1_1CommandLineParser.html) provides a full featured command line parser (used by the standalone components of your module).
     - We recommend to use OpenMP as soon as possible. Please wrap any OpenMP call around <code>#ifdef </code>
     - Geometry class
     - 
