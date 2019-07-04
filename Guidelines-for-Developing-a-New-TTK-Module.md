@@ -13,7 +13,7 @@ To create a blank new module, enter the following command from the top of TTK's 
 Assuming your module name is <code>HelloWorld</code>, the above command will create the following directories:
   - <code>core/base/helloWorld</code>
   - <code>core/vtk/ttkHelloWorld</code>
-  - <code>core/paraview/HelloWorld</code>
+  - <code>paraview/HelloWorld</code>
   - <code>standalone/HelloWorld</code>
 
 The last directory (<code>standalone/HelloWorld</code>) contains 2 standalone programs using your new module (one in command line, the other one with a basic VTK-based GUI). If you do not wish to provide/maintain these standalone programs, simply remove the directory <code>standalone/HelloWorld</code>.
