@@ -12,11 +12,11 @@ on the old TTK CMake architecture:
       1. `HelloWorld.h`
       1. `CMakeLists.txt`
   1. **core/vtk/ttkHelloWorld/**
-      1. `ttkBlank.cpp`
-      1. `ttkBlank.h`
+      1. `ttkHelloWorld.cpp`
+      1. `ttkHelloWorld.h`
       1. `CMakeLists.txt`
   1. **paraview/HelloWorld/**
-      1. `Blank.xml`
+      1. `HelloWorld.xml`
       1. `CMakeLists.txt`
   1. **standalone/HelloWorld/**
       1. `cmd/`
@@ -29,9 +29,9 @@ on the old TTK CMake architecture:
       1. `HelloWorld.h`
       1. `CMakeLists.txt`
   1. **core/vtk/ttkHelloWorld/**
-      1. `ttkBlank.cpp`
-      1. `ttkBlank.h`
-      1. `Blank.xml`
+      1. `ttkHelloWorld.cpp`
+      1. `ttkHelloWorld.h`
+      1. `HelloWorld.xml`
       1. `CMakeLists.txt`
       1. `TTKWrapper.cmake`
       1. `vtk.module`
