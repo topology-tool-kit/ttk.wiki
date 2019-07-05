@@ -33,11 +33,11 @@ on the old TTK CMake architecture:
       1. `ttkHelloWorld.h`
       1. `HelloWorld.xml`
       1. `CMakeLists.txt`
-      1. `HellowWorld.cmake`
+      1. `TTKWrapper.cmake`
       1. `vtk.module`
       1. `ttk.module`
   1. **paraview/HelloWorld/**
-      1. `HelloWorld.cmake`
+      1. `TTKFilter.cmake`
   1. **standalone/HelloWorld/**
       1. `cmd/`
       1. `gui/`
