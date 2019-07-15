@@ -1,6 +1,5 @@
 # Features
 - Surface quadrangulation
-- fix restriction on vtu for topological simplification?
 - various state files (harmonic ftr, multi-scale mapper, mfeat, topological compression?)
 - Rips complex 
 - MR grids
@@ -16,3 +15,6 @@
 - TTK_ENABLE_OPENMP_1, TTK_ENABLE_OPENMP_LATEST (to enable at least openmp 1 calls on Windows)
 - Branch decomposition
 
+# Fixes
+- fix restriction on vtu for topological simplification?
+- topological simplification upon image resampling
