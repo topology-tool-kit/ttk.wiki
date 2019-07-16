@@ -13,6 +13,7 @@
 - FTC, FTR
 - TTK_ENABLE_OPENMP_1, TTK_ENABLE_OPENMP_LATEST (to enable at least openmp 1 calls on Windows)
 - Branch decomposition
+- automatic docker build in travis
 
 # Fixes
 - fix restriction on vtu for topological simplification?
