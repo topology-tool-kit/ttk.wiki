@@ -1,3 +1,5 @@
+# Before the release
+
 - [ ] Update ChangeLog
 
 - [ ] Update splash screen
@@ -11,3 +13,7 @@
 
 - [ ] Run every example from examples/
 
+# After the release
+
+- [ ] Update https://topology-tool-kit.github.io/downloads.html
+- [ ] https://topology-tool-kit.github.io/tutorials.html
