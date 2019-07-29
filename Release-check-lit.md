@@ -17,3 +17,4 @@
 
 - [ ] Update https://topology-tool-kit.github.io/downloads.html
 - [ ] Update https://topology-tool-kit.github.io/tutorials.html
+- [ ] Update https://topology-tool-kit.github.io/doc/html/index.html
