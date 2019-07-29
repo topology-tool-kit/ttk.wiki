@@ -16,4 +16,4 @@
 # After the release
 
 - [ ] Update https://topology-tool-kit.github.io/downloads.html
-- [ ] https://topology-tool-kit.github.io/tutorials.html
+- [ ] Update https://topology-tool-kit.github.io/tutorials.html
