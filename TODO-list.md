@@ -1,16 +1,18 @@
 # Features
-- Surface quadrangulation
 - various state files (harmonic ftr, multi-scale mapper, mfeat, topological compression?)
 - Rips complex 
 - MR grids
 - experiment processLowerStar
-- experiment with ananonda?
+- MDS embedding from distance matrix
+- MT edit distances
+- ttkHelloWorld/HelloWorld as an experimental replacement of ttkBlank/Blank:
+  - -> ttkAlgorithm -> vtkAlgorithm, ttk::Wrapper
+  - ttkAlgorithm: class implementation of all macros
+  - from a user's perspective: RequestData, getTriangulation, ShallowCopy
+- experiment with anaconda?
 - High dimensional simplicial complexes (generic support d > 3)
 - Improve multiple input handling
 - Combinatorial vector field data topology
-- MDS embedding from distance matrix
-- MT edit distances
-- FTC, FTR
 - TTK_ENABLE_OPENMP_1, TTK_ENABLE_OPENMP_LATEST (to enable at least openmp 1 calls on Windows)
 - Branch decomposition
 - automatic docker build in travis
