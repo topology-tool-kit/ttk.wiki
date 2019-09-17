@@ -1,6 +1,6 @@
 # Features
 - various state files (multi-scale mapper, mfeat, topological compression?)
-- periodic grid support for all modules
+- periodic grid support for all modules (fix segfault if unstructured grid)
 - experimental branch: docker paraview57 build from sources
 - Rips complex 
 - MR grids
