@@ -1,5 +1,7 @@
 # Features
-- various state files (harmonic ftr, multi-scale mapper, mfeat, topological compression?)
+- various state files (multi-scale mapper, mfeat, topological compression?)
+- periodic grid support for all modules
+- experimental branch: docker paraview57 build from sources
 - Rips complex 
 - MR grids
 - experiment processLowerStar
