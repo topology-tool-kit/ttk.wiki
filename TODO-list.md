@@ -1,16 +1,14 @@
 # Features
-- various state files (multi-scale mapper, mfeat, topological compression?)
-- periodic grid support for all modules (fix segfault if unstructured grid)
+- switch to asserts #274
+- switch to ttkAlgorithm API (TODO: legacy triangulation shipping support by default)
+- switch to generalized periodic grid support for all modules
+- various state files (multi-scale mapper)
 - experimental branch: docker paraview57 build from sources
-- Rips complex 
-- MR grids
 - experiment processLowerStar
 - MDS embedding from distance matrix
+- Rips complex 
+- MR grids
 - MT edit distances
-- ttkHelloWorld/HelloWorld as an experimental replacement of ttkBlank/Blank:
-  - -> ttkAlgorithm -> vtkAlgorithm, ttk::Wrapper
-  - ttkAlgorithm: class implementation of all macros
-  - from a user's perspective: RequestData, getTriangulation, ShallowCopy
 - experiment with anaconda?
 - High dimensional simplicial complexes (generic support d > 3)
 - Improve multiple input handling
