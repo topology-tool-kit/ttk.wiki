@@ -1,7 +1,8 @@
 # Features
-- switch to asserts #274
+- switch to asserts #274 (?)
 - switch to ttkAlgorithm API (TODO: legacy triangulation shipping support by default)
 - switch to generalized periodic grid support for all modules
+- replace "preprocess" by "precondition"
 - various state files (multi-scale mapper)
 - experimental branch: docker paraview57 build from sources
 - experiment processLowerStar
