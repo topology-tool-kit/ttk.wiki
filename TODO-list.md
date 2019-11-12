@@ -3,6 +3,7 @@
 - switch to ttkAlgorithm API (TODO: legacy triangulation shipping support by default)
 - switch to generalized periodic grid support for all modules
 - replace "preprocess" by "precondition"
+- send abstract triangulations to the base class (avoids low level check for explicitness, see ttk-dev)
 - various state files (multi-scale mapper)
 - experimental branch: docker paraview57 build from sources
 - experiment processLowerStar
