@@ -3,7 +3,7 @@
 - switch to ttkAlgorithm API (TODO: legacy triangulation shipping support by default)
 - switch to generalized periodic grid support for all modules
 - replace "preprocess" by "precondition"
-- templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 30% for vtu
+- templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu
 - various state files (multi-scale mapper)
 - experimental branch: docker paraview57 build from sources
 - experiment processLowerStar
