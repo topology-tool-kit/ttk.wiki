@@ -1,10 +1,11 @@
 # TTK christmas hackathon
 - replace "preprocess" by "precondition" [todo for all]
 - templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu. [start with blank module, replicate for all others]
+- add interaction elements with the gui [start with blank module, replicate for all others]
 - switch to generalized periodic grid support for all modules. [start with blank module, replicate for all others]
-- switch to asserts #274 (?)
 - switch to ttkAlgorithm API (TODO: legacy triangulation shipping support by default) [start with helloworld, replicate for all others]
 - update CONTRIBUTING.md (dev branch)
+- switch to asserts #274 (?)
 - notify ttk-dev with edits to installation procedure
 - wait for 0.9.9 release before updating the website 
 
