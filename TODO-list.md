@@ -1,9 +1,14 @@
-# Features
+# TTK christmas hackathon
+- replace "preprocess" by "precondition" [todo for all]
+- templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu. [start with blank module, replicate for all others]
+- switch to generalized periodic grid support for all modules. [start with blank module, replicate for all others]
 - switch to asserts #274 (?)
-- switch to ttkAlgorithm API (TODO: legacy triangulation shipping support by default)
-- switch to generalized periodic grid support for all modules
-- replace "preprocess" by "precondition"
-- templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu
+- switch to ttkAlgorithm API (TODO: legacy triangulation shipping support by default) [start with helloworld, replicate for all others]
+- update CONTRIBUTING.md (dev branch)
+- notify ttk-dev with edits to installation procedure
+- wait for 0.9.9 release before updating the website 
+
+# Features
 - various state files (multi-scale mapper)
 - experimental branch: docker paraview57 build from sources
 - experiment processLowerStar
