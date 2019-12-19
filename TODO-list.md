@@ -1,8 +1,9 @@
 # TTK christmas hackathon
 - discuss new API:
-  - macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2)
   - base class for helloWorld?
   - periodic support in ttkTriangulationAlgorithm?
+  - macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2)
+
 [DONE] - replace "preprocess" by "precondition" [todo for all]
 [READY] - templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu. [start with blank module, replicate for all others]
 - add interaction elements with the gui [start with blank module, replicate for all others]
