@@ -1,6 +1,6 @@
 # TTK christmas hackathon
 - discuss new API:
-  - macro for triangulation templating (ttkTriangulationMacro)
+  - macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2)
   - base class for helloWorld?
   - periodic support in ttkTriangulationAlgorithm?
 [DONE] - replace "preprocess" by "precondition" [todo for all]
