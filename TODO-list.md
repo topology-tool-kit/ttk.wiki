@@ -1,6 +1,9 @@
 # TTK christmas hackathon
+- discuss new API:
+  - base class for helloWorld?
+  - periodic support in ttkTriangulationAlgorithm?
 [DONE] - replace "preprocess" by "precondition" [todo for all]
-- templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu. [start with blank module, replicate for all others]
+[READY] - templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu. [start with blank module, replicate for all others]
 - add interaction elements with the gui [start with blank module, replicate for all others]
 - switch to generalized periodic grid support for all modules. [start with blank module, replicate for all others]
 - switch to ttkAlgorithm API (TODO: legacy triangulation shipping support by default) [start with helloworld, replicate for all others]
