@@ -5,10 +5,15 @@
   - macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2)
 
 [DONE] - replace "preprocess" by "precondition" [todo for all]
+
 [READY] - templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu. [start with blank module, replicate for all others]
-- add interaction elements with the gui [start with blank module, replicate for all others]
+
+- move preconditioning check to dedicated function in the AbstractTriangulationClass [julien], to be called from all child classes in KAMIKAZE MODE.
+
 - switch to generalized periodic grid support for all modules. [start with blank module, replicate for all others]
 - switch to ttkAlgorithm API (TODO: legacy triangulation shipping support by default) [start with helloworld, replicate for all others]
+- add interaction elements with the gui [start with blank module, replicate for all others]
+
 - update CONTRIBUTING.md (dev branch)
 - switch to asserts #274 (?)
 - notify ttk-dev with edits to installation procedure
