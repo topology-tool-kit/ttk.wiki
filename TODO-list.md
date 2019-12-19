@@ -2,9 +2,16 @@
 - discuss new API:
   - base class for helloWorld?
   - periodic support in ttkTriangulationAlgorithm?
+  - XML automatic generation for general features (Debug, ThreadNumber, Periodic, etc)
   - macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2 reimplemented from vtkTemplateMacro)
 
-[DONE] - replace "preprocess" by "precondition" [todo for all]
+- default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
+
+- triangulation transport management (current method, registry)
+
+
+
+
 
 [READY] - templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu. [start with blank module, replicate for all others]
 
@@ -18,6 +25,7 @@
 - switch to asserts #274 (?)
 - notify ttk-dev with edits to installation procedure
 - wait for 0.9.9 release before updating the website 
+[DONE] - replace "preprocess" by "precondition" [todo for all]
 
 # Features
 - various state files (multi-scale mapper)
