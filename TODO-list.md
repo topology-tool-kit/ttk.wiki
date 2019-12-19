@@ -1,9 +1,10 @@
 # TTK christmas hackathon
 - discuss new API:
   - base class for helloWorld?
-  - periodic support in ttkTriangulationAlgorithm?
   - XML automatic generation for general features (Debug, ThreadNumber, Periodic, etc)
   - macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2 reimplemented from vtkTemplateMacro)
+
+- ttk module for turning a vtkImageData into a periodic grid (that would turn the triangulation flag on)
 
 - default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
 
