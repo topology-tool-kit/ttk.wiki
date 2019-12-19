@@ -2,7 +2,7 @@
 - discuss new API:
   - base class for helloWorld?
   - periodic support in ttkTriangulationAlgorithm?
-  - macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2)
+  - macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2 reimplemented from vtkTemplateMacro)
 
 [DONE] - replace "preprocess" by "precondition" [todo for all]
 
