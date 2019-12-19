@@ -1,6 +1,7 @@
 # TTK christmas hackathon
 - discuss new API:
   - put the "Use all available cores again"
+  - helloworld example showcase setvoidpointer to avoid data copy (not copy)
   - base class for helloWorld?
   - XML automatic generation for general features (Debug, ThreadNumber, Periodic, etc)
   - macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2 reimplemented from vtkTemplateMacro)
