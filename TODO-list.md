@@ -1,26 +1,24 @@
 # TTK christmas hackathon
 - discuss new API:
-  - put the "Use all available cores again"
-  - helloworld example showcase setvoidpointer to avoid data copy (not copy)
+  - put the "Use all available cores again" [JONAS]
+  - helloworld example showcase setvoidpointer to avoid data copy (not copy) [JONAS]
   - XML automatic generation for general features (Debug, ThreadNumber, etc)
-  - macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2 reimplemented from vtkTemplateMacro)
 
-- ttk module for turning a vtkImageData into a periodic grid (that would turn the triangulation flag on)
+- templating by triangulation type
+   - move preconditioning check to dedicated function in the AbstractTriangulationClass, to be called from all child classes in KAMIKAZE MODE [JULIEN, WIP]
+  - macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2 reimplemented from vtkTemplateMacro) [JULIEN & JONAS]
+  - templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu. [start with blank module, replicate for all others]
+
+
+- generic boundary periodic conditions
+  - ttk module for turning a vtkImageData into a periodic grid (that would turn the triangulation flag on) 
 
 - default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
 
 - triangulation transport management (current method, registry)
 
+- switch to ttkAlgorithm API 
 
-
-
-
-[READY] - templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu. [start with blank module, replicate for all others]
-
-- move preconditioning check to dedicated function in the AbstractTriangulationClass [julien], to be called from all child classes in KAMIKAZE MODE.
-
-- switch to generalized periodic grid support for all modules. [start with blank module, replicate for all others]
-- switch to ttkAlgorithm API (TODO: legacy triangulation shipping support by default) [start with helloworld, replicate for all others]
 - add interaction elements with the gui [start with blank module, replicate for all others]
 
 - update CONTRIBUTING.md (dev branch)
