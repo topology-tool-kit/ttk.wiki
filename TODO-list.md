@@ -1,4 +1,6 @@
 # TTK christmas hackathon
+- fix what we broke
+
 - discuss new API:
   - put the "Use all available cores again" [JONAS]
   - helloworld example showcase setvoidpointer to avoid data copy (not copy) [JONAS]
