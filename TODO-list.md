@@ -1,5 +1,7 @@
 # TTK christmas hackathon
 - fix what we broke
+  - examples/
+  - ttk-data/
 
 - discuss new API:
   - put the "Use all available cores again" [JONAS]
