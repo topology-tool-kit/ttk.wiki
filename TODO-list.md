@@ -2,6 +2,7 @@
 
 - discuss new API:
   - put the "Use all available cores again" [JONAS]
+  - separate setupTriangulation and execute 
   - helloworld example showcase setvoidpointer to avoid data copy (not copy) [JONAS]
   - XML automatic generation for general features (Debug, ThreadNumber, etc)
 
