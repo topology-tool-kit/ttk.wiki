@@ -1,8 +1,4 @@
 # TTK christmas hackathon
-- fix what we broke
-  - examples/
-  - ttk-data/
-  - suspicion: broken threadNumber_ handling yielding erratic values (and segfaults)
 
 - discuss new API:
   - put the "Use all available cores again" [JONAS]
