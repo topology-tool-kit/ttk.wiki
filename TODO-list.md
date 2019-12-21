@@ -1,5 +1,8 @@
 # TTK christmas hackathon
 
+- new debug API:
+  - change function names (start lower case)
+
 - discuss new API:
   - put the "Use all available cores again" [JONAS]
   - separate setupTriangulation and execute 
