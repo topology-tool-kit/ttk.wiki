@@ -15,8 +15,9 @@
 
 # Python API
 - investigate multiple inheritance issue (virtual inheritance issue, check Blank VS HelloWorld)
-  - test with Blank only (to see if there's the same problem)
   - **HIGH PRIORITY** confirm this is indeed the issue @pierre-guillou
+  - test with Blank only (to see if there's the same problem)
+    - if it works, ask ttk::Wrapper to virtually inheritate from ttk::Debug
   - if confirmed, workaround multiple inheritance by having a base class registry in ttkAlgorithm 
   - NOTE: **BEFORE** migrating to the new ttkAlgorithm API
 - @CharlesGueunet & @pierre-guillou
