@@ -7,6 +7,15 @@
 
 # ParaView 5.8
 - switch to standard iterators instead of void pointers
+- @CharlesGueunet
+
+# Internal API migration
+- debug API (in progress)
+- algorithm API (in progress)
+- triangulation API (in progress)
+  - Make a PeriodicGrid filter in paraview to turn on/off periodicity
+
+
 
 # Features
 - various state files (multi-scale mapper)
