@@ -24,6 +24,8 @@
 # Internal API migration
 - debug API (in progress)
   - do ScalarFieldSmoother first to evaluate performance impact
+  - move welcome message to debug constructor (performance)
+     - double check quiet mode + command line parser (sandalones)
 - algorithm API (in progress)
 - triangulation API (in progress)
   - Make a PeriodicGrid filter in paraview to turn on/off periodicity
