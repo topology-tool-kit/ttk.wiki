@@ -1,5 +1,7 @@
+# Continuous integration with azur
+- launch ttk-data statefiles, make screenshots and make them available for visual check
 
-
+# 
 
 # Features
 - various state files (multi-scale mapper)
@@ -27,27 +29,27 @@
 
 # TTK christmas hackathon 2019
 
-[DONE] - new debug API:
+- [DONE] new debug API:
   - change function names (start lower case)
 
 - discuss new API:
-  [DONE] - put the "Use all available cores again" [JONAS]
-  [DONE] - separate setupTriangulation and execute 
-  [other module] - helloworld example showcase setvoidpointer to avoid data copy (not copy) [JONAS]
-  [DONE] - XML automatic generation for general features (Debug, ThreadNumber, etc)
+  - [DONE] put the "Use all available cores again" [JONAS]
+  - [DONE] separate setupTriangulation and execute 
+  - [DONE, other module] helloworld example showcase setvoidpointer to avoid data copy (not copy) [JONAS]
+  - [DONE] XML automatic generation for general features (Debug, ThreadNumber, etc)
 
 - templating by triangulation type
-  [DONE] - move preconditioning check to dedicated function in the AbstractTriangulationClass, to be called from all child classes in KAMIKAZE MODE [JULIEN, WIP]
-  [DONE] - macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2 reimplemented from vtkTemplateMacro) [JULIEN & JONAS]
-  [DONE] - templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu. [start with blank module, replicate for all others]
-  - 
+  - [DONE] move preconditioning check to dedicated function in the AbstractTriangulationClass, to be called from all child classes in KAMIKAZE MODE [JULIEN, WIP]
+  - [DONE] macro for triangulation templating (ttkTriangulationMacro, ttkTriangulationMacro1, ttkTriangulationMacro2 reimplemented from vtkTemplateMacro) [JULIEN & JONAS]
+  - [DONE] templatize base classes by triangulation type (avoids low level check for explicitness, see ttk-dev). marginal gain for vti (if any), about 20% for vtu. [start with blank module, replicate for all others]
+  - [TODO] propagate
 
 
 - generic boundary periodic conditions
-  - ttk module for turning a vtkImageData into a periodic grid (that would turn the triangulation flag on) 
+  - [TODO] ttk module for turning a vtkImageData into a periodic grid (that would turn the triangulation flag on) 
 
 - default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
-
+  - [TODO] @CharlesGueunet
 - triangulation transport management (current method, registry)
 
 - switch to ttkAlgorithm API 
