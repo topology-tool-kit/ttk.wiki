@@ -15,6 +15,7 @@
 
 # Python API
 - investigate multiple inheritance issue 
+  - **HIGH PRIORITY** confirm this is indeed the issue
   - if confirmed, workaround multiple inheritance by having a base class registry in ttkAlgorithm 
   - NOTE: **BEFORE** migrating to the new ttkAlgorithm API
 - @CharlesGueunet & @pierre-guillou
