@@ -27,7 +27,7 @@
 - triangulation API (in progress)
   - Make a PeriodicGrid filter in paraview to turn on/off periodicity
   - transport management, to double check with @JonasLukasczyk
-  - getVertexNeighbors(const int &vertexId, vector<int> &neighborList) const, for *ALL* API, for *ALL* queries
+  - (low priority) getVertexNeighbors(const int &vertexId, vector<int> &neighborList) const, for *ALL* API, for *ALL* queries
 
 # Documentation
 - update CONTRIBUTING.md (PRs to dev branch, check KAMIKAZE)
