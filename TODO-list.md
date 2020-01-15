@@ -1,12 +1,24 @@
 # Continuous integration with azur
 - launch ttk-data statefiles, make screenshots and make them available for visual check @CharlesGueunet
 
-# Packaging
-- ttk-paraview.{deb, rpm}, ttk.{deb, rpm} (ubuntu lts + centos)
+# Packaging (cpack)
+- ubuntu lts + centos
+- ttk-optional.{deb, rpm} (optional deps: zfp, spectra)
+- ttk-paraview.{deb, rpm} (branded paraview with ttk examples)
+- ttk.{deb, rpm} (ttk, ttk-vtk, paraview plugins)
 - @pierre-guillou
 
 # ParaView 5.8
 - switch to standard iterators instead of void pointers
+- default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
+- @CharlesGueunet
+
+# Python API
+- investigate multiple inheritance issue 
+- @CharlesGueunet & @pierre-guillou
+
+# OpenMP
+- enable openmp 1.0 on windows
 - @CharlesGueunet
 
 # Internal API migration
@@ -14,8 +26,12 @@
 - algorithm API (in progress)
 - triangulation API (in progress)
   - Make a PeriodicGrid filter in paraview to turn on/off periodicity
+  - transport management, to double check with @JonasLukasczyk
 
-
+# Documentation
+- update CONTRIBUTING.md (PRs to dev branch, check KAMIKAZE)
+- wait for 0.9.9 release before updating the website 
+- notify ttk-dev with edits to installation procedure
 
 # Features
 - various state files (multi-scale mapper)
@@ -38,10 +54,7 @@
 - topological simplification upon image resampling
 - fix double-templating (check for VTKIDTYPE)
 
-# Documentation
-- update CONTRIBUTING.md (PRs to dev branch, check KAMIKAZE)
-- wait for 0.9.9 release before updating the website 
-- notify ttk-dev with edits to installation procedure
+
 
 
 
