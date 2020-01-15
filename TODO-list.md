@@ -1,18 +1,3 @@
-# Continuous integration with azur
-- launch ttk-data statefiles, make screenshots and make them available for visual check @CharlesGueunet
-
-# Packaging (cpack)
-- ubuntu lts + centos
-- ttk-optional.{deb, rpm} (optional deps: zfp, spectra)
-- ttk-paraview.{deb, rpm} (branded paraview with ttk examples)
-- ttk.{deb, rpm} (ttk, ttk-vtk, paraview plugins)
-- @pierre-guillou
-
-# ParaView 5.8
-- switch to standard iterators instead of void pointers
-- default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
-- @CharlesGueunet
-
 # Python API
 - investigate multiple inheritance issue (virtual inheritance issue, check Blank VS HelloWorld)
   - **HIGH PRIORITY** confirm this is indeed the issue @pierre-guillou
@@ -22,6 +7,18 @@
   - if confirmed, workaround multiple inheritance by having a base class registry in ttkAlgorithm 
   - NOTE: **BEFORE** migrating to the new ttkAlgorithm API
 - @CharlesGueunet & @pierre-guillou
+
+# ParaView 5.8
+- switch to standard iterators instead of void pointers
+- default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
+- @CharlesGueunet
+
+# Packaging (cpack)
+- ubuntu lts + centos
+- ttk-optional.{deb, rpm} (optional deps: zfp, spectra)
+- ttk-paraview.{deb, rpm} (branded paraview with ttk examples)
+- ttk.{deb, rpm} (ttk, ttk-vtk, paraview plugins)
+- @pierre-guillou
 
 # OpenMP
 - enable openmp 1.0 on windows
@@ -37,6 +34,12 @@
   - Make a PeriodicGrid filter in paraview to turn on/off periodicity
   - transport management, to double check with @JonasLukasczyk
   - (low priority) getVertexNeighbors(const int &vertexId, vector<int> &neighborList) const, for *ALL* API, for *ALL* queries
+
+# Continuous integration with azur
+- launch ttk-data statefiles, make screenshots and make them available for visual check @CharlesGueunet
+
+
+
 
 # Documentation
 - update CONTRIBUTING.md (PRs to dev branch, check KAMIKAZE)
