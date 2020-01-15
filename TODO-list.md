@@ -35,7 +35,7 @@
   - Make a PeriodicGrid filter in paraview to turn on/off periodicity
   - transport management, to double check with @JonasLukasczyk
   - (low priority) getVertexNeighbors(const int &vertexId, vector<int> &neighborList) const, for *ALL* API, for *ALL* queries
-    - not a really idea: in implicit mode, the gain should be barely noticeable. in explicit mode, the info is already stored.
+    - not a really good idea: in implicit mode, the gain should be barely noticeable. in explicit mode, the info is already stored.
 
 # Continuous integration with azur
 - launch ttk-data statefiles, make screenshots and make them available for visual check @CharlesGueunet
