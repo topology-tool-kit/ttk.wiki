@@ -23,6 +23,7 @@
 
 # Internal API migration
 - debug API (in progress)
+  - do ScalarFieldSmoother first to evaluate performance impact
 - algorithm API (in progress)
 - triangulation API (in progress)
   - Make a PeriodicGrid filter in paraview to turn on/off periodicity
