@@ -1,7 +1,12 @@
 # Continuous integration with azur
-- launch ttk-data statefiles, make screenshots and make them available for visual check
+- launch ttk-data statefiles, make screenshots and make them available for visual check @CharlesGueunet
 
-# 
+# Packaging
+- ttk-paraview.{deb, rpm}, ttk.{deb, rpm} (ubuntu lts + centos)
+- @pierre-guillou
+
+# ParaView 5.8
+- switch to standard iterators instead of void pointers
 
 # Features
 - various state files (multi-scale mapper)
@@ -24,6 +29,10 @@
 - topological simplification upon image resampling
 - fix double-templating (check for VTKIDTYPE)
 
+# Documentation
+- update CONTRIBUTING.md (PRs to dev branch, check KAMIKAZE)
+- wait for 0.9.9 release before updating the website 
+- notify ttk-dev with edits to installation procedure
 
 
 
@@ -51,13 +60,9 @@
 - default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
   - [TODO] @CharlesGueunet
 - triangulation transport management (current method, registry)
+  - [TODO] Checks
 
 - switch to ttkAlgorithm API 
+  - [TODO] migrate 
 
-- add interaction elements with the gui [start with blank module, replicate for all others]
 
-- update CONTRIBUTING.md (dev branch)
-- switch to asserts #274 (?)
-- notify ttk-dev with edits to installation procedure
-- wait for 0.9.9 release before updating the website 
-[DONE] - replace "preprocess" by "precondition" [todo for all]
