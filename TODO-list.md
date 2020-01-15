@@ -8,8 +8,9 @@
   - NOTE: **BEFORE** migrating to the new ttkAlgorithm API
 - @CharlesGueunet & @pierre-guillou
 
-# ParaView 5.8
+# ParaView 5.9
 - switch to standard iterators instead of void pointers
+  - **HIGH PRIORITY** fix this before moving on to the new ttkAlgorithm API
 - default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
 - @CharlesGueunet
 
