@@ -31,6 +31,7 @@
 - triangulation API (in progress)
   - Make a PeriodicGrid filter in paraview to turn on/off periodicity
   - transport management, to double check with @JonasLukasczyk
+  - case tables for implicit and periodic (need preconditioning), see Jules @pierre-guillou
   - (low priority) getVertexNeighbors(const int &vertexId, vector<int> &neighborList) const, for *ALL* API, for *ALL* queries
     - not a really good idea: in implicit mode, the gain should be barely noticeable. in explicit mode, the info is already stored.
 
