@@ -13,6 +13,7 @@
 
 # Packaging (cpack)
 - ubuntu lts + centos
+    - + windows + macos?
 - ttk-optional.{deb, rpm} (optional deps: zfp, spectra)
 - ttk-paraview.{deb, rpm} (branded paraview with ttk examples)
 - ttk.{deb, rpm} (ttk, ttk-vtk, paraview plugins)
