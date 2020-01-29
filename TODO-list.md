@@ -1,10 +1,3 @@
-# Python API
-- investigate multiple inheritance issue 
-  - **HIGH PRIORITY** confirm this is indeed the issue @pierre-guillou
-  - if confirmed, workaround multiple inheritance by having a base class registry in ttkAlgorithm 
-  - NOTE: **BEFORE** migrating to the new ttkAlgorithm API
-- @CharlesGueunet & @pierre-guillou
-
 # ParaView 5.9
 - switch to standard iterators instead of void pointers
   - **HIGH PRIORITY** fix this before moving on to the new ttkAlgorithm API
@@ -22,6 +15,8 @@
 # OpenMP
 - enable openmp 1.0 on windows
 - @CharlesGueunet
+- investigate parallelism in separatrix construction (MSC) @pierre-guillou
+
 
 # Internal API migration
 - debug API (in progress)
@@ -69,7 +64,12 @@
 - fix double-templating (check for VTKIDTYPE)
 
 
-
+# Python API [DONE]
+- investigate multiple inheritance issue 
+  - **HIGH PRIORITY** confirm this is indeed the issue @pierre-guillou
+  - if confirmed, workaround multiple inheritance by having a base class registry in ttkAlgorithm 
+  - NOTE: **BEFORE** migrating to the new ttkAlgorithm API
+- @CharlesGueunet & @pierre-guillou
 
 
 # TTK christmas hackathon 2019
