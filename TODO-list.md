@@ -1,6 +1,7 @@
 # ParaView 5.9
 - switch to standard iterators instead of void pointers
   - **HIGH PRIORITY** fix this before moving on to the new ttkAlgorithm API
+  - _MIGRATE_ all modules to the temporary ttkUtils::GetVoidPointer() and ttkUtils::WritePointer() implementations
 - default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
 - @CharlesGueunet
 
@@ -18,18 +19,16 @@
 - investigate parallelism in separatrix construction (MSC) @pierre-guillou
 
 
-# Internal API migration
+# Internal API migrations
 - debug API (in progress)
   - do ScalarFieldSmoother first to evaluate performance impact
-  - move welcome message to debug constructor (performance)
-     - double check quiet mode + command line parser (sandalones)
 - algorithm API (in progress)
 - triangulation API (in progress)
-  - Make a PeriodicGrid filter in paraview to turn on/off periodicity
+  - see Blank for an example
+  - make a PeriodicGrid filter in paraview to turn on/off periodicity
   - transport management, to double check with @JonasLukasczyk
   - case tables for implicit and periodic (need preconditioning), see Jules @pierre-guillou
-  - (low priority) getVertexNeighbors(const int &vertexId, vector<int> &neighborList) const, for *ALL* API, for *ALL* queries
-    - not a really good idea: in implicit mode, the gain should be barely noticeable. in explicit mode, the info is already stored.
+- memory leaks (no new, VTK_DEBUB_LEAKS)
 
 # Continuous integration with azur
 - launch ttk-data statefiles, make screenshots and make them available for visual check @CharlesGueunet
