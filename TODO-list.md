@@ -28,6 +28,8 @@
   - make a PeriodicGrid filter in paraview to turn on/off periodicity
   - transport management, to double check with @JonasLukasczyk
   - case tables for implicit and periodic (need preconditioning), see Jules @pierre-guillou
+- AOS VS SOA: 
+  - migrate to tkUtils::GetVoidPointer() and ttkUtils::WritePointer() (see PR #328)
 - memory leaks (no new, VTK_DEBUB_LEAKS)
 
 # Continuous integration with azur
