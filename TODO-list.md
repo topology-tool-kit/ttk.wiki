@@ -21,7 +21,6 @@
 
 # Internal API migrations
 - debug API (in progress)
-  - do ScalarFieldSmoother first to evaluate performance impact
 - algorithm API (in progress)
 - triangulation API (in progress)
   - see Blank for an example
