@@ -2,7 +2,7 @@
 - switch to standard iterators instead of void pointers
   - **HIGH PRIORITY** fix this before moving on to the new ttkAlgorithm API
   - _MIGRATE_ all modules to the temporary ttkUtils::GetVoidPointer() and ttkUtils::WritePointer() implementations
-- default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
+- [DONE] default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
 - @CharlesGueunet
 
 # Packaging (cpack)
