@@ -30,7 +30,7 @@
 - AOS VS SOA: 
   - migrate to tkUtils::GetVoidPointer() and ttkUtils::WritePointer() (see PR #328)
 - memory leaks (no new, VTK_DEBUB_LEAKS)
-- remove periodicity flag if any
+- remove periodicity flag if any (generic support now provided by PeriodicGrid)
 
 # Continuous integration with azur
 - launch ttk-data statefiles, make screenshots and make them available for visual check @CharlesGueunet
