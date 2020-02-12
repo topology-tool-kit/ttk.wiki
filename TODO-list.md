@@ -36,14 +36,13 @@
 - launch ttk-data statefiles, make screenshots and make them available for visual check @CharlesGueunet
 
 
-
-
 # Documentation
 - update CONTRIBUTING.md (PRs to dev branch, check KAMIKAZE)
 - wait for 0.9.9 release before updating the website 
 - notify ttk-dev with edits to installation procedure
 
 # Features
+- store pPairs on the fly in FTM tree
 - various state files (multi-scale mapper)
 - experimental branch: docker paraview57 build from sources
 - experiment processLowerStar
