@@ -1,4 +1,5 @@
 # Before the release
+- [ ] Check all module PV GUIs (right category?, right layout?)
 
 - [ ] Update ChangeLog
 
