@@ -24,7 +24,10 @@
 - algorithm API (in progress)
 - triangulation API (in progress)
   - see Blank for an example
-  - make a PeriodicGrid filter in paraview to turn on/off periodicity
+  - [DONE] make a PeriodicGrid filter in paraview to turn on/off periodicity
+  - Implicit preconditioning
+    - port to periodic grids
+    - caching
   - transport management, to double check with @JonasLukasczyk
   - case tables for implicit and periodic (need preconditioning), see Jules @pierre-guillou
 - [***DONE***] AOS VS SOA: 
