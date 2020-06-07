@@ -49,12 +49,12 @@
 - store pPairs on the fly in FTM tree
 - various state files (multi-scale mapper)
 - experimental branch: docker paraview57 build from sources
-- experiment processLowerStar
-- MDS embedding from distance matrix
+- [DONE] experiment processLowerStar
+- [DONE] MDS embedding from distance matrix
 - Rips complex 
 - MR grids
 - MT edit distances
-- experiment with anaconda?
+- [DONE] experiment with anaconda?
 - High dimensional simplicial complexes (generic support d > 3)
 - Improve multiple input handling
 - Combinatorial vector field data topology
