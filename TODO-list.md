@@ -46,6 +46,7 @@
 - notify ttk-dev with edits to installation procedure
 
 # Features
+- fix things in 1D
 - store pPairs on the fly in FTM tree
 - various state files (multi-scale mapper)
 - experimental branch: docker paraview57 build from sources
