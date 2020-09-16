@@ -10,7 +10,10 @@
   - [ ] CMakeLists.txt
   - [ ] core/base/common/Debug.h
 
-- [ ] switch TTK_ENABLE_KAMIKAZE from OFF to ON
+- [ ] switch developer flags to default values:
+  - [ ] Build mode: Release
+  - [ ] TTK_ENABLE_KAMIKAZE ON
+  - [ ] TTK_ENABLE_DOUBLE_TEMPLATING ON
 
 - [ ] Run every example from ttk-data
 
@@ -18,7 +21,10 @@
 
 - [ ] PR from dev to stable
  
-- [ ] switch TTK_ENABLE_KAMIKAZE from ON to OFF on dev
+- [ ] switch back developer flags to developer values:
+  - [ ] Build mode: Debug
+  - [ ] TTK_ENABLE_KAMIKAZE OFF
+  - [ ] TTK_ENABLE_DOUBLE_TEMPLATING OFF
 
 
 # After the release
