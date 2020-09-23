@@ -10,6 +10,8 @@
   - [ ] CMakeLists.txt
   - [ ] core/base/common/Debug.h
 
+- [ ] Build and test doxygen documentation
+
 - [ ] switch developer flags to default values:
   - [ ] Build mode: Release
   - [ ] TTK_ENABLE_KAMIKAZE ON
