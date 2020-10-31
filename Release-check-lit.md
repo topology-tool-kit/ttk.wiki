@@ -38,4 +38,3 @@
 # For 0.9.9 only
 
 - [ ] Deploy azure on the stable branch
-- [ ] Delete the master branch
