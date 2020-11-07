@@ -3,6 +3,8 @@
 
 - [ ] Update ChangeLog
 
+- [ ] Update LICENSE
+
 - [ ] Update splash screen
 
 - [ ] Update versioning
