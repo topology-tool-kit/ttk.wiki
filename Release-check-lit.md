@@ -23,6 +23,8 @@
 
 - [ ] Run every example from examples/
 
+- [ ] tag release
+
 - [ ] PR from dev to stable
  
 - [ ] switch back developer flags to developer values:
