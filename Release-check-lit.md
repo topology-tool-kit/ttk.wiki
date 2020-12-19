@@ -24,6 +24,8 @@
 - [ ] Run every example from examples/
 
 - [ ] tag release
+  - [ ] git tag -a 0.9.9 -m "TTK 0.9.9"
+  - [ ] git push --tags 
 
 - [ ] PR from dev to stable
  
