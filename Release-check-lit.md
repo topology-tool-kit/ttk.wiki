@@ -19,6 +19,8 @@
   - [ ] TTK_ENABLE_KAMIKAZE ON
   - [ ] TTK_ENABLE_DOUBLE_TEMPLATING ON
 
+- [ ] Run builtin examples
+
 - [ ] Run every example from ttk-data
 
 - [ ] Run every example from examples/
