@@ -28,6 +28,7 @@
 - [ ] tag release
   - [ ] git tag -a 0.9.9 -m "TTK 0.9.9"
   - [ ] git push --tags 
+  - [ ] same for ttk-data
 
 - [ ] PR from dev to stable
  
