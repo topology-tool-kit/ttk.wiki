@@ -5,13 +5,7 @@
 - [DONE] default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
 - @CharlesGueunet
 
-# Packaging (cpack)
-- ubuntu lts + centos
-    - + windows + macos?
-- ttk-optional.{deb, rpm} (optional deps: zfp, spectra)
-- ttk-paraview.{deb, rpm} (branded paraview with ttk examples)
-- ttk.{deb, rpm} (ttk, ttk-vtk, paraview plugins)
-- @pierre-guillou
+
 
 # OpenMP
 - enable openmp 1.0 on windows
@@ -107,3 +101,11 @@
   - [TODO] migrate 
 
 
+# DONE
+## Packaging (cpack)
+- ubuntu lts + centos
+    - + windows + macos?
+- ttk-optional.{deb, rpm} (optional deps: zfp, spectra)
+- ttk-paraview.{deb, rpm} (branded paraview with ttk examples)
+- ttk.{deb, rpm} (ttk, ttk-vtk, paraview plugins)
+- @pierre-guillou
