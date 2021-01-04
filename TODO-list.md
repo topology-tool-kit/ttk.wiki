@@ -5,15 +5,50 @@
 - [DONE] default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
 - @CharlesGueunet
 
+# Continuous integration with azur
+- launch ttk-data statefiles, make screenshots and make them available for visual check @CharlesGueunet
+
+# Features
+- topomap integration
+- hyperbolic embedding for planar trees (ttkPlanarGraphLayout)
+- fix things in 1D
+- store pPairs on the fly in FTM tree
+- various state files (multi-scale mapper)
+- Rips complex 
+- MR grids
+- MT edit distances
+- High dimensional simplicial complexes (generic support d > 3)
+- Improve multiple input handling
+- Combinatorial vector field data topology
+- TTK_ENABLE_OPENMP_1, TTK_ENABLE_OPENMP_LATEST (to enable at least openmp 1 calls on Windows)
+- Branch decomposition
+
+# Fixes
+- fix restriction on vtu for topological simplification?
+- topological simplification upon image resampling
+- fix double-templating (check for VTKIDTYPE)
 
 
-# OpenMP
-- enable openmp 1.0 on windows
+
+
+
+
+
+# DONE
+## Packaging (cpack)
+- ubuntu lts + centos
+    - + windows + macos?
+- ttk-optional.{deb, rpm} (optional deps: zfp, spectra)
+- ttk-paraview.{deb, rpm} (branded paraview with ttk examples)
+- ttk.{deb, rpm} (ttk, ttk-vtk, paraview plugins)
+- @pierre-guillou
+
+## OpenMP
+- enable openmp 1.0 on windows (now using clang-cl)
 - @CharlesGueunet
 - investigate parallelism in separatrix construction (MSC) @pierre-guillou
 
-
-# Internal API migrations
+## Internal API migrations
 - debug API (in progress)
 - algorithm API (in progress)
 - triangulation API (in progress)
@@ -30,48 +65,19 @@
 - remove periodicity flag if any (generic support now provided by PeriodicGrid)
 - common comperator (based on a sort) to mutualize (and speedup) the multiple SoS implementations
 
-# Continuous integration with azur
-- launch ttk-data statefiles, make screenshots and make them available for visual check @CharlesGueunet
-
-
-# Documentation
+## Documentation
 - update CONTRIBUTING.md (PRs to dev branch, check KAMIKAZE)
 - wait for 0.9.9 release before updating the website 
 - notify ttk-dev with edits to installation procedure
 
-# Features
-- fix things in 1D
-- store pPairs on the fly in FTM tree
-- various state files (multi-scale mapper)
-- experimental branch: docker paraview57 build from sources
-- [DONE] experiment processLowerStar
-- [DONE] MDS embedding from distance matrix
-- Rips complex 
-- MR grids
-- MT edit distances
-- [DONE] experiment with anaconda?
-- High dimensional simplicial complexes (generic support d > 3)
-- Improve multiple input handling
-- Combinatorial vector field data topology
-- TTK_ENABLE_OPENMP_1, TTK_ENABLE_OPENMP_LATEST (to enable at least openmp 1 calls on Windows)
-- Branch decomposition
-- automatic docker build in travis
-
-# Fixes
-- fix restriction on vtu for topological simplification?
-- topological simplification upon image resampling
-- fix double-templating (check for VTKIDTYPE)
-
-
-# Python API [DONE]
+## Python API [DONE]
 - investigate multiple inheritance issue 
   - **HIGH PRIORITY** confirm this is indeed the issue @pierre-guillou
   - if confirmed, workaround multiple inheritance by having a base class registry in ttkAlgorithm 
   - NOTE: **BEFORE** migrating to the new ttkAlgorithm API
 - @CharlesGueunet & @pierre-guillou
 
-
-# TTK christmas hackathon 2019
+## TTK christmas hackathon 2019
 
 - [DONE] new debug API:
   - change function names (start lower case)
@@ -99,13 +105,3 @@
 
 - switch to ttkAlgorithm API 
   - [TODO] migrate 
-
-
-# DONE
-## Packaging (cpack)
-- ubuntu lts + centos
-    - + windows + macos?
-- ttk-optional.{deb, rpm} (optional deps: zfp, spectra)
-- ttk-paraview.{deb, rpm} (branded paraview with ttk examples)
-- ttk.{deb, rpm} (ttk, ttk-vtk, paraview plugins)
-- @pierre-guillou
