@@ -12,8 +12,6 @@
   - [ ] CMakeLists.txt
   - [ ] core/base/common/Debug.h
 
-- [ ] Build and test doxygen documentation
-
 - [ ] switch developer flags to default values:
   - [ ] Build mode: Release
   - [ ] TTK_ENABLE_KAMIKAZE ON
@@ -24,6 +22,8 @@
 - [ ] Run every example from ttk-data
 
 - [ ] Run every example from examples/
+
+- [ ] Build and test doxygen documentation
 
 - [ ] tag release
   - [ ] git tag -a 0.9.9 -m "TTK 0.9.9"
