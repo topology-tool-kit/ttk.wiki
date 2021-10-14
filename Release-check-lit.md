@@ -21,7 +21,7 @@
 
 - [ ] Run builtin examples
 
-- [ ] Run every example from ttk-data
+- [ ] Run every example from ttk-data (pvsm and py)
 
 - [ ] Run every example from examples/
 
