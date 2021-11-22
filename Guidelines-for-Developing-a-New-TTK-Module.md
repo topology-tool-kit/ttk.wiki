@@ -72,7 +72,7 @@ Now, before diving in the implementation of your module, we invite you to read c
   - **TODO** ParaView layer: make sure to assign your module to the right category.
 
   - **TODO** General recommendations:
-    - Never use <code>new</code> (or related functions, such as VTK's <code>::New()</code>).
+    - **Never** use <code>new</code> (or related functions, such as VTK's <code>::New()</code>).
 # 3. Documentation
   - TTK uses [Doxygen](http://www.doxygen.nl/) to generate online documentations.
   - Please provide a general documentation for each class you write.
