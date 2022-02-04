@@ -46,8 +46,9 @@
 
 # ccache in CI (optional)
 - if the CI takes too long to build ttk (this can happen after editing a core header file), trigger a new cache. 
-- `git tag -f ccache && git push -f ttk-public ccache`
 - delete the previous ccache pre-release in github (https://github.com/topology-tool-kit/ttk/releases)
+- `git tag -f ccache && git push -f ttk-public ccache`
+
 
 # For 0.9.9 only
 
