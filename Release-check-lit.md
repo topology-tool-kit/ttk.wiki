@@ -1,6 +1,10 @@
 # Before the release
 - [ ] Check all module PV GUIs (right category?, right layout?)
 
+- [ ] Double check mkdocs (all examples do indeed link to all the TTK modules they used, and reciprocally)
+
+- [ ] Update module white list for Kitware (ParaView integration) based on CI tests
+
 - [ ] Update ChangeLog
 
 - [ ] Update LICENSE
