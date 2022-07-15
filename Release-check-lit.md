@@ -29,6 +29,10 @@
 
 - [ ] Run every example from examples/
 
+- [ ] tag paraview release
+  - [ ] git tag -a "v5.10.1" -m "TTK ParaView 5.10.1"
+  - [ ] git push --tags
+
 - [ ] tag release
   - [ ] git tag -a 0.9.9 -m "TTK 0.9.9"
   - [ ] git push --tags 
