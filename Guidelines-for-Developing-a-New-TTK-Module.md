@@ -73,7 +73,7 @@ Now, before diving in the implementation of your module, we invite you to read c
 
   - **TODO** General recommendations:
     - **Never** use <code>new</code> (or related functions, such as VTK's <code>::New()</code>).
-    - Use performance profilers (perf+hotspot) and memory leak trackers (heaptrack)
+    - Use performance profilers (perf+hotspot,, with CMAKE_CXX_FLAGS="--ggdb -fno-omit-frame-pointer") and memory leak trackers (heaptrack)
 
 # 3. Documentation
   - TTK uses [Doxygen](http://www.doxygen.nl/) to generate online documentations.
