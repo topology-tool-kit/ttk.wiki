@@ -1,13 +1,11 @@
 # Features
 - topomap integration
+- pandas reader and writer
+- Combinatorial vector field data topology
 - hyperbolic embedding for planar trees (ttkPlanarGraphLayout)
-- store pPairs on the fly in FTM tree
 - various state files (multi-scale mapper)
-- Rips complex 
-- MR grids
 - High dimensional simplicial complexes (generic support d > 3)
 - Improve multiple input handling
-- Combinatorial vector field data topology
 - TTK_ENABLE_OPENMP_1, TTK_ENABLE_OPENMP_LATEST (to enable at least openmp 1 calls on Windows)
 
 # Fixes
@@ -16,16 +14,6 @@
 - fix double-templating (check for VTKIDTYPE)
 - fix things in 1D
 - fix 64bit ids
-
-# ParaView 5.9
-- switch to standard iterators instead of void pointers
-  - **HIGH PRIORITY** fix this before moving on to the new ttkAlgorithm API
-  - _MIGRATE_ all modules to the temporary ttkUtils::GetVoidPointer() and ttkUtils::WritePointer() implementations
-- [DONE] default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
-- @CharlesGueunet
-
-# Continuous integration with azur
-- launch ttk-data statefiles, make screenshots and make them available for visual check @CharlesGueunet
 
 
 
@@ -106,3 +94,15 @@
 
 - switch to ttkAlgorithm API 
   - [TODO] migrate 
+
+
+# ParaView 5.9
+- switch to standard iterators instead of void pointers
+  - **HIGH PRIORITY** fix this before moving on to the new ttkAlgorithm API
+  - _MIGRATE_ all modules to the temporary ttkUtils::GetVoidPointer() and ttkUtils::WritePointer() implementations
+- [DONE] default installation path for paraview plugin (in CMAKE_INSTALL_PREFIX)?
+- @CharlesGueunet
+
+# Continuous integration with azur
+- launch ttk-data statefiles, make screenshots and make them available for visual check @CharlesGueunet
+
