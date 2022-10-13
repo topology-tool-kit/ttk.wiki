@@ -54,6 +54,7 @@
 
 # ccache in CI (optional)
 - if the CI takes too long to build ttk (this can happen after editing a core header file), trigger a new cache. 
+- delete pre-existing pre-release with ccache tag
 - `git tag -f ccache && git push -f ttk-public ccache`
 
 
