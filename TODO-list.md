@@ -1,6 +1,7 @@
 # Features
 - topomap integration
 - rotated morse-smale complex computations
+- arbitrary cell-complex API
 - pandas reader and writer
 - Combinatorial vector field data topology
 - hyperbolic embedding for planar trees (ttkPlanarGraphLayout)
