@@ -1,4 +1,5 @@
 # Features
+- nmi/ari score computation
 - topomap integration
 - rotated morse-smale complex computations
 - arbitrary cell-complex API
