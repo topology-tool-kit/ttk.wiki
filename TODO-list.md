@@ -2,6 +2,7 @@
 - nmi/ari score computation
 - topomap integration
 - rotated morse-smale complex computations
+- check cyclic v-paths when computing v-paths
 - arbitrary cell-complex API
 - remove the triangulation container
 - arbitrary dimension
