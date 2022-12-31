@@ -2,7 +2,7 @@
 - nmi/ari score computation
 - topomap integration
 - rotated morse-smale complex computations
-- move lts backend switch in the base API
+- move lts backend switch to the base API
 - arbitrary cell-complex API
 - remove the triangulation container
 - arbitrary dimension
