@@ -31,7 +31,9 @@
 
 - [ ] tag paraview release
   - [ ] git tag -a "v5.10.1" -m "TTK ParaView 5.10.1"
-  - [ ] git push --tags
+  - [ ] git push origin v5.10.1
+  - [ ] git tag -a "v5.10.1-headless" -m "TTK ParaView 5.10.1 (headless)"
+  - [ ] git push origin v5.10.1-headless
 
 - [ ] tag release
   - [ ] git tag -a 0.9.9 -m "TTK 0.9.9"
