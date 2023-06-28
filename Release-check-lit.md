@@ -49,6 +49,7 @@
 
 
 # After the release
+- [ ] Run ttk-data/states/whiteList.sh and send the output to Kitware
 - [ ] Update https://topology-tool-kit.github.io/installation.html
 - [ ] Update https://topology-tool-kit.github.io/downloads.html
 - [ ] Update https://topology-tool-kit.github.io/tutorials.html
