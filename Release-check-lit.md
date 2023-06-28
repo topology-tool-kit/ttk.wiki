@@ -1,5 +1,5 @@
 # Before the release
-- [ ] Check all module PV GUIs (right category?, right layout?)
+- [ ] Check all module PV GUIs (right category?, right layout?, right paper references?)
 
 - [ ] Build and double-check mkdocs: all examples do indeed link to all the TTK modules they used (core/vtk), and reciprocally
 
