@@ -16,6 +16,8 @@
   - [ ] CMakeLists.txt
   - [ ] core/base/common/Debug.h
 
+- [ ] Update ttk-paraview versioning
+
 - [ ] switch developer flags to default values and BUILD:
   - [ ] Build mode: Release
   - [ ] TTK_ENABLE_KAMIKAZE ON
