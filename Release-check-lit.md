@@ -21,7 +21,6 @@
 - [ ] switch developer flags to default values and BUILD:
   - [ ] Build mode: Release
   - [ ] TTK_ENABLE_KAMIKAZE ON
-  - [ ] TTK_ENABLE_DOUBLE_TEMPLATING ON
 
 - [ ] Build and test doxygen documentation
 
