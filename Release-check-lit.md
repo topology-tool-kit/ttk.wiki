@@ -48,6 +48,7 @@
 - [ ] Update https://topology-tool-kit.github.io/downloads.html
 - [ ] Update https://topology-tool-kit.github.io/tutorials.html
 - [ ] Update https://topology-tool-kit.github.io/doc/html/index.html
+- [ ] Update https://topology-tool-kit.github.io/examples/
 
 # ccache in CI (optional)
 - if the CI takes too long to build ttk (this can happen after editing a core header file), trigger a new cache. 
