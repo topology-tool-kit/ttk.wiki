@@ -42,11 +42,6 @@
   - [ ] same for ttk-data
 
 - [ ] PR from dev to stable
- 
-- [ ] switch back developer flags to developer values:
-  - [ ] Build mode: Debug
-  - [ ] TTK_ENABLE_KAMIKAZE OFF
-
 
 # After the release
 - [ ] Update https://topology-tool-kit.github.io/installation.html
