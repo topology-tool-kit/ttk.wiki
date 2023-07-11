@@ -46,7 +46,6 @@
 - [ ] switch back developer flags to developer values:
   - [ ] Build mode: Debug
   - [ ] TTK_ENABLE_KAMIKAZE OFF
-  - [ ] TTK_ENABLE_DOUBLE_TEMPLATING OFF
 
 
 # After the release
