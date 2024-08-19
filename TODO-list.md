@@ -1,13 +1,11 @@
 # Features
 - nmi/ari score computation
-- topomap integration
 - rotated morse-smale complex computations
 - move lts backend switch to the base API
 - arbitrary cell-complex API
 - remove the triangulation container
 - arbitrary dimension
 - pandas reader and writer
-- Combinatorial vector field data topology
 - hyperbolic embedding for planar trees (ttkPlanarGraphLayout)
 - various state files (multi-scale mapper)
 - High dimensional simplicial complexes (generic support d > 3)
