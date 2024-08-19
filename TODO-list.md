@@ -1,5 +1,4 @@
 # Features
-- nmi/ari score computation
 - rotated morse-smale complex computations
 - move lts backend switch to the base API
 - arbitrary cell-complex API
