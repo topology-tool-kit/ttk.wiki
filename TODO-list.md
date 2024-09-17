@@ -1,3 +1,6 @@
+# Continuous integration
+- make a special case for pvbatch (for mpiExample.py), paths may need to be adjusted to include the path to the installed mpi library (see the ttk-paraview-headless build logs)
+
 # Features
 - rotated morse-smale complex computations
 - move lts backend switch to the base API
