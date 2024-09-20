@@ -1,6 +1,7 @@
 # Continuous integration
 - update hashes for ttk-data python scripts
 - make a special case for pvbatch (for mpiExample.py), paths may need to be adjusted to include the path to the installed mpi library (see the ttk-paraview-headless build logs)
+- several examples are buggy when run with MPI (merge tree examples, ms-quadrangulation)
 
 # Features
 - rotated morse-smale complex computations
