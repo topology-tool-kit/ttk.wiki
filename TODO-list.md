@@ -1,3 +1,7 @@
+# Examples
+- new backend for critical point tracking
+- simple cosmic web extraction (with voids and void walls, i.e., disperse-like)
+
 # Continuous integration
 - update hashes for ttk-data python scripts
 - make a special case for pvbatch (for mpiExample.py), paths may need to be adjusted to include the path to the installed mpi library (see the ttk-paraview-headless build logs)
