@@ -8,6 +8,7 @@
 - several examples are buggy when TTK is built with MPI (merge tree examples, ms-quadrangulation)
 
 # Features
+- if `TTK_ENABLE_64BIT_IDS` is ON, then automatically put `TTK_ENABLE_DCG_OPTIMIZE_MEMORY` on too?
 - rotated morse-smale complex computations
 - move lts backend switch to the base API
 - arbitrary cell-complex API
