@@ -1,3 +1,8 @@
+# Immediate TODOs
+- fix `omp_set_nested` (faster macos ci)
+- update patchset to pv6
+- PRs
+
 # Examples
 - new backend for critical point tracking
 - simple cosmic web extraction (with voids and void walls, i.e., disperse-like)
