@@ -1,6 +1,7 @@
 # Immediate TODOs
 - fix `omp_set_nested` (faster macos ci)
 - update patchset to pv6
+- fix docker packaging (upgrade ubuntu)
 - PRs
 
 # Examples
